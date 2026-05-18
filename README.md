@@ -20,7 +20,7 @@ Site institucional estático em HTML, CSS e JavaScript, pronto para publicação
 Atualize estes dados antes de publicar:
 
 - WhatsApp atual: `(11) 96251-1402`, configurado em `script.js` e nos links de fallback do `index.html`.
-- Instagram: troque `@vektorsolucoes` e o link no rodapé/contato.
-- E-mail atual: `facilitywork@gmail.com`.
-- Endereço: ajuste a cidade, estado ou endereço completo.
+- Instagram: troque `@vektocoree` e o link no rodapé/contato.
+- E-mail atual: `facilitywork477@gmail.com`.
+- Endereço: MAUÁ , São Paulo  ou endereço completo.
 - Domínio: atualize o campo `url` do JSON-LD em `index.html`.
